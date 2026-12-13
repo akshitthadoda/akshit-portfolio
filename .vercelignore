@@ -1,0 +1,7 @@
+node_modules
+dist
+design
+.env
+.env.*
+!.env.example
+.git

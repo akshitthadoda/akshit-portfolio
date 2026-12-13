@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akshit Thadoda — Web Developer &amp; Creative Technologist</title>
+    <meta
+      name="description"
+      content="Portfolio of Akshit Thadoda, Web Developer specializing in Flutter, AI-powered solutions, and modern web applications. Explore projects and get in touch."
+    />
+    <meta name="author" content="Akshit Thadoda" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" id="canonical-url" href="https://my-portfolio-1zz7.vercel.app/" />
+
+    <!-- OpenGraph Social Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Akshit Thadoda Portfolio" />
+    <meta property="og:title" content="Akshit Thadoda — Web Developer &amp; Creative Technologist" />
+    <meta
+      property="og:description"
+      content="Portfolio of Akshit Thadoda, Web Developer specializing in Flutter, AI-powered solutions, and modern web applications. Explore projects and get in touch."
+    />
+    <meta property="og:url" id="og-url" content="https://my-portfolio-1zz7.vercel.app/" />
+
+    <!-- Twitter / X Social Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Akshit Thadoda — Web Developer &amp; Creative Technologist" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Akshit Thadoda, Web Developer specializing in Flutter, AI-powered solutions, and modern web applications."
+    />
+
+    <!-- Monochrome Inline SVG Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='800' font-size='32'%3EA.%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Akshit Thadoda",
+        "jobTitle": "Web Developer & Creative Technologist",
+        "url": "https://my-portfolio-1zz7.vercel.app/",
+        "email": "mailto:akshitthadoda88@gmail.com",
+        "sameAs": [
+          "https://www.linkedin.com/in/akshit-thadoda-406084376/",
+          "https://github.com/akshitthadoda"
+        ],
+        "knowsAbout": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Flutter",
+          "Dart",
+          "Python",
+          "Firebase",
+          "JSON",
+          "Generative AI",
+          "AI Automation",
+          "Video Editing",
+          "Graphic Design"
+        ]
+      }
+    </script>
+
+    <!-- Editorial Typography Pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400..800&family=Instrument+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="/script.js"></script>
+  </head>
+  <body>
+    <!-- Keyboard Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Custom Desktop Cursor -->
+    <div id="cursor-dot" class="custom-cursor-dot" aria-hidden="true"></div>
+    <div id="cursor-ring" class="custom-cursor-ring" aria-hidden="true"></div>
+
+    <!-- ================================================================
+         1. PRELOADER
+         ================================================================ -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+      <div class="preloader-bar-track">
+        <div id="preloader-bar" class="preloader-bar-fill"></div>
+      </div>
+      <div class="preloader-inner container">
+        <span class="label-mono preloader-brand">AKSHIT THADODA</span>
+        <span id="preloader-percent" class="label-mono preloader-percent tabular-nums">00%</span>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         2. NAVIGATION BAR (Three-Zone Minimal Header)
+         ================================================================ -->
+    <header id="navbar" class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-wordmark" data-cursor-hover aria-label="Akshit Thadoda Home">
+          AKSHIT<span class="brand-dot">.</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="desktop-nav">
+          <a href="#about" class="nav-link" data-nav-link="about" data-cursor-hover>About</a>
+          <a href="#services" class="nav-link" data-nav-link="services" data-cursor-hover>Services</a>
+          <a href="#skills" class="nav-link" data-nav-link="skills" data-cursor-hover>Skills</a>
+          <a href="#projects" class="nav-link" data-nav-link="projects" data-cursor-hover>Work</a>
+          <a href="#contact" class="nav-link" data-nav-link="contact" data-cursor-hover>Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn btn-light header-cta"
+            data-open-contact-modal
+            data-magnetic
+            data-cursor-hover
+          >
+            <span>Let's Talk</span>
+          </button>
+
+          <button
+            id="mobile-menu-open"
+            type="button"
+            class="icon-btn mobile-menu-trigger"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Fullscreen Navigation Drawer -->
+    <div
+      id="mobile-menu"
+      class="mobile-menu"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile navigation"
+      hidden
+    >
+      <div class="mobile-menu-header">
+        <span class="brand-wordmark">AKSHIT.</span>
+        <button
+          id="mobile-menu-close"
+          type="button"
+          class="icon-btn"
+          aria-label="Close navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-menu-nav" aria-label="Mobile links">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#projects" class="mobile-nav-link">Work</a>
+        <a href="#approach" class="mobile-nav-link">Approach</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+
+      <div class="mobile-menu-footer">
+        <a href="mailto:akshitthadoda88@gmail.com" class="label-mono mobile-contact-link">akshitthadoda88@gmail.com</a>
+        <a href="tel:+919904749475" class="label-mono mobile-contact-link">+91 9904749475</a>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- ================================================================
+           3. HERO SECTION (Pure Black)
+           ================================================================ -->
+      <section id="home" class="section-hero theme-dark">
+        <div class="container hero-container">
+          <div class="hero-main">
+            <!-- Top Identity & Availability Strip -->
+            <div class="hero-meta-row reveal-up">
+              <div class="hero-identity-line">
+                <span class="label-mono hero-author">Akshit Thadoda</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="label-mono hero-role">Web Developer &amp; Creative Technologist</span>
+              </div>
+              <span class="label-mono hero-availability">Available for Projects</span>
+            </div>
+
+            <!-- Main Editorial Headline with Masked Reveal -->
+            <h1 class="hero-headline" data-parallax="0.05" aria-label="I build digital experiences that make ideas real.">
+              <span class="reveal-mask">
+                <span class="hero-line" data-reveal-delay="0">I BUILD DIGITAL</span>
+              </span>
+              <span class="reveal-mask">
+                <span class="hero-line" data-reveal-delay="90">EXPERIENCES THAT</span>
+              </span>
+              <span class="reveal-mask">
+                <span class="hero-line" data-reveal-delay="180">
+                  MAKE IDEAS <span class="text-outline-white" data-cursor-hover>REAL.</span>
+                </span>
+              </span>
+            </h1>
+
+            <!-- Introduction, Action Buttons & Social Icons -->
+            <div class="hero-bottom-grid">
+              <div class="hero-tagline-col reveal-up reveal-delay-1">
+                <p class="hero-tagline">
+                  Building modern websites, cross-platform Flutter apps, and AI-powered digital products with clean engineering and creative visual thinking.
+                </p>
+              </div>
+
+              <div class="hero-cta-col reveal-up reveal-delay-2">
+                <div class="hero-btn-group">
+                  <a href="#projects" class="btn btn-light" data-magnetic data-cursor-hover>
+                    <span>View My Work</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <line x1="12" y1="5" x2="12" y2="19"></line>
+                      <polyline points="19 12 12 19 5 12"></polyline>
+                    </svg>
+                  </a>
+                </div>
+
+                <div class="hero-social-icons" aria-label="Social profiles">
+                  <a
+                    href="https://www.linkedin.com/in/akshit-thadoda-406084376/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="icon-btn"
+                    aria-label="LinkedIn profile"
+                    data-magnetic
+                    data-cursor-hover
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/akshitthadoda"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="icon-btn"
+                    aria-label="GitHub profile"
+                    data-magnetic
+                    data-cursor-hover
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scroll Indicator Footer Strip -->
+          <div class="hero-scroll-bar">
+            <a href="#about" class="scroll-indicator" data-cursor-hover>
+              <span class="scroll-line-track" aria-hidden="true">
+                <span class="scroll-line-drop"></span>
+              </span>
+              <span class="label-mono">Scroll to Explore</span>
+            </a>
+            <span class="label-mono hero-year tabular-nums">PORTFOLIO · 2026</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4. ABOUT ME SECTION (Pure White)
+           ================================================================ -->
+      <section id="about" class="section theme-light section-bordered-light">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <h2 class="section-title">
+              ABOUT <span class="text-outline-black" data-cursor-hover>ME.</span>
+            </h2>
+            <span class="label-mono section-kicker">Profile &amp; Learning Journey</span>
+          </div>
+
+          <div class="about-grid">
+            <!-- Profile & Learning Journey Card -->
+            <div class="about-left-col scroll-reveal stagger-1">
+              <div class="profile-summary-card">
+                <span class="label-mono card-kicker">Profile Snapshot</span>
+                <h3 class="profile-name">Akshit Thadoda</h3>
+                <p class="body-sm text-muted-light">
+                  Web Developer, AI Specialist, Video Editor, and AI Graphic Designer focused on building clean, useful digital products.
+                </p>
+
+                <div class="profile-journey-block">
+                  <span class="label-mono meta-label">Learning Journey</span>
+                  <div class="experience-metric tabular-nums">12 Months</div>
+                  <p class="body-sm text-muted-light">
+                    Dedicated hands-on web development learning, building real-world responsive websites, Flutter apps, and AI workflows from scratch.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Editorial Bio & Technical Interests -->
+            <div class="about-bio-col scroll-reveal stagger-2">
+              <p class="bio-statement">
+                "I'm a Web Developer passionate about Flutter, AI-powered solutions, and creative technology. I enjoy learning new technologies, exploring innovative ideas, and building practical digital products that solve real-world problems."
+              </p>
+
+              <p class="body-md text-muted-light bio-supporting">
+                Alongside web and mobile engineering, I combine generative AI tools, video editing, and visual design to shape cohesive products—from structured backend data and responsive layouts to memorable brand visuals.
+              </p>
+
+              <div class="about-meta-grid">
+                <div class="about-meta-block">
+                  <span class="label-mono meta-label">Technical Interests</span>
+                  <p class="body-md">
+                    Modern Web Interfaces · Flutter Mobile Apps · Python &amp; Firebase Backends · Generative AI &amp; Automation
+                  </p>
+                </div>
+                <div class="about-meta-block">
+                  <span class="label-mono meta-label">Creative Direction</span>
+                  <p class="body-md">
+                    Editorial Monochrome Systems · Cinematic &amp; AI Reels · Brand &amp; Social Media Visuals
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           5. SERVICES SECTION (Pure Black)
+           ================================================================ -->
+      <section id="services" class="section theme-dark">
+        <div class="container">
+          <div class="section-header section-header-dark scroll-reveal">
+            <h2 class="section-title">
+              CORE <span class="text-outline-white" data-cursor-hover>SERVICES.</span>
+            </h2>
+            <span class="label-mono section-kicker-dark">What I Deliver</span>
+          </div>
+
+          <div class="services-grid">
+            <!-- Service 01 -->
+            <article class="service-card scroll-reveal stagger-1" data-cursor-hover>
+              <header class="service-card-top">
+                <svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span class="label-mono service-num tabular-nums">01</span>
+              </header>
+              <div class="service-card-body">
+                <h3 class="service-title">Web Development</h3>
+                <ul class="service-list">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Flutter</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Service 02 -->
+            <article class="service-card scroll-reveal stagger-2" data-cursor-hover>
+              <header class="service-card-top">
+                <svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+                <span class="label-mono service-num tabular-nums">02</span>
+              </header>
+              <div class="service-card-body">
+                <h3 class="service-title">AI Solutions</h3>
+                <ul class="service-list">
+                  <li>AI Automation</li>
+                  <li>Generative AI</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Service 03 -->
+            <article class="service-card scroll-reveal stagger-3" data-cursor-hover>
+              <header class="service-card-top">
+                <svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="1"></rect>
+                  <line x1="7" y1="4" x2="7" y2="20"></line>
+                  <line x1="17" y1="4" x2="17" y2="20"></line>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <line x1="2" y1="8" x2="7" y2="8"></line>
+                  <line x1="2" y1="16" x2="7" y2="16"></line>
+                  <line x1="17" y1="8" x2="22" y2="8"></line>
+                  <line x1="17" y1="16" x2="22" y2="16"></line>
+                </svg>
+                <span class="label-mono service-num tabular-nums">03</span>
+              </header>
+              <div class="service-card-body">
+                <h3 class="service-title">Video Editing</h3>
+                <ul class="service-list">
+                  <li>Reels</li>
+                  <li>Cinematic Editing</li>
+                  <li>AI Reels</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Service 04 -->
+            <article class="service-card scroll-reveal stagger-4" data-cursor-hover>
+              <header class="service-card-top">
+                <svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+                <span class="label-mono service-num tabular-nums">04</span>
+              </header>
+              <div class="service-card-body">
+                <h3 class="service-title">AI Graphic Design</h3>
+                <ul class="service-list">
+                  <li>Creative Design</li>
+                  <li>Branding</li>
+                  <li>Social Media Design</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           6. SKILLS SECTION — ORGANIZED BY CATEGORY (Dark Gray #171717)
+           ================================================================ -->
+      <section id="skills" class="section theme-charcoal">
+        <div class="container">
+          <div class="section-header section-header-dark scroll-reveal">
+            <h2 class="section-title">
+              TECHNICAL <span class="text-outline-white" data-cursor-hover>SKILLS.</span>
+            </h2>
+            <span class="label-mono section-kicker-dark">Organized Capabilities</span>
+          </div>
+
+          <div class="skills-categories-grid">
+            <!-- Category 1 -->
+            <article class="skill-category-card scroll-reveal stagger-1" data-cursor-hover>
+              <div class="skill-cat-head">
+                <span class="label-mono skill-cat-num tabular-nums">01</span>
+                <h3 class="skill-cat-title">Frontend Development</h3>
+              </div>
+              <ul class="skill-cat-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+
+            <!-- Category 2 -->
+            <article class="skill-category-card scroll-reveal stagger-2" data-cursor-hover>
+              <div class="skill-cat-head">
+                <span class="label-mono skill-cat-num tabular-nums">02</span>
+                <h3 class="skill-cat-title">App Development</h3>
+              </div>
+              <ul class="skill-cat-list">
+                <li>Flutter</li>
+                <li>Dart</li>
+              </ul>
+            </article>
+
+            <!-- Category 3 -->
+            <article class="skill-category-card scroll-reveal stagger-3" data-cursor-hover>
+              <div class="skill-cat-head">
+                <span class="label-mono skill-cat-num tabular-nums">03</span>
+                <h3 class="skill-cat-title">Backend and Database</h3>
+              </div>
+              <ul class="skill-cat-list">
+                <li>Python</li>
+                <li>Firebase</li>
+                <li>JSON</li>
+              </ul>
+            </article>
+
+            <!-- Category 4 -->
+            <article class="skill-category-card scroll-reveal stagger-4" data-cursor-hover>
+              <div class="skill-cat-head">
+                <span class="label-mono skill-cat-num tabular-nums">04</span>
+                <h3 class="skill-cat-title">Artificial Intelligence</h3>
+              </div>
+              <ul class="skill-cat-list">
+                <li>Generative AI</li>
+                <li>AI Automation</li>
+              </ul>
+            </article>
+
+            <!-- Category 5 -->
+            <article class="skill-category-card scroll-reveal stagger-4" data-cursor-hover>
+              <div class="skill-cat-head">
+                <span class="label-mono skill-cat-num tabular-nums">05</span>
+                <h3 class="skill-cat-title">Creative Skills</h3>
+              </div>
+              <ul class="skill-cat-list">
+                <li>Video Editing</li>
+                <li>Graphic Design</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           7. SELECTED PROJECTS SHOWCASE (Pure White)
+           ================================================================ -->
+      <section id="projects" class="section theme-light section-bordered-light">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <h2 class="section-title">
+              SELECTED <span class="text-outline-black" data-cursor-hover>WORK.</span>
+            </h2>
+            <span class="label-mono section-kicker">Featured Case Studies</span>
+          </div>
+
+          <div class="projects-stack">
+            <!-- PROJECT 1: PRT Global Supply (Desktop Website Mockup) -->
+            <article class="project-card scroll-reveal">
+              <div class="mockup-stage mockup-stage-desktop" data-parallax-media>
+                <div class="browser-chrome" aria-hidden="true">
+                  <div class="browser-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="browser-address label-mono">p-r-t-global-supply-luv6.vercel.app</div>
+                </div>
+                <button
+                  type="button"
+                  class="project-media-wrap project-media-desktop"
+                  data-open-case-study="prt"
+                  data-cursor-hover
+                  aria-label="Open PRT Global Supply Case Study"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-12_at_11.22.26_07e9b5cb.jpeg"
+                    alt="PRT Global Supply responsive business website cover showcase"
+                    class="project-image"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="project-media-fallback" hidden>
+                    <span class="label-mono">01 · Full-Stack Web Development</span>
+                    <strong class="fallback-title">PRT GLOBAL SUPPLY</strong>
+                  </div>
+                  <span class="media-overlay-label label-mono">Open Case Study</span>
+                </button>
+              </div>
+
+              <div class="project-details">
+                <div class="project-meta-line label-mono">
+                  <span>01</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Full-Stack Web Development</span>
+                </div>
+                <h3 class="project-title">PRT Global Supply</h3>
+                <p class="body-md text-secondary-light">
+                  A modern responsive business website for a company specializing in paper and chemical supply solutions.
+                </p>
+
+                <ul class="project-features">
+                  <li>Responsive website design across desktop and mobile</li>
+                  <li>Product and industry information architecture</li>
+                  <li>Company information and dedicated contact section</li>
+                  <li>Organized dynamic content using JSON</li>
+                  <li>Backend functionality using Python</li>
+                </ul>
+
+                <div class="project-tech-inline label-mono" aria-label="Technologies used">
+                  <span>HTML5</span>
+                  <span aria-hidden="true">/</span>
+                  <span>CSS3</span>
+                  <span aria-hidden="true">/</span>
+                  <span>JavaScript</span>
+                  <span aria-hidden="true">/</span>
+                  <span>JSON</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Python</span>
+                </div>
+
+                <div class="project-actions">
+                  <a
+                    href="https://p-r-t-global-supply-luv6.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-dark"
+                    data-magnetic
+                    data-cursor-hover
+                  >
+                    <span>View Live Project</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-outline-dark"
+                    data-open-case-study="prt"
+                    data-magnetic
+                    data-cursor-hover
+                  >
+                    <span>Case Study</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 2: NoteSphere (Mobile App Showcase Frame) -->
+            <article class="project-card project-card-alt scroll-reveal">
+              <div class="project-details project-details-order">
+                <div class="project-meta-line label-mono">
+                  <span>02</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Study &amp; Notes App for College Students</span>
+                </div>
+                <h3 class="project-title">NoteSphere</h3>
+                <p class="body-md text-secondary-light">
+                  NoteSphere gives college students one place to find semester notes, syllabus and study resources. Content is organised the way a university organises it, and a student's profile, study goal and reading preferences make the app feel personal rather than like a file dump.
+                </p>
+
+                <ul class="project-features">
+                  <li>Course, semester, and subject hierarchy backed by Cloud Firestore</li>
+                  <li>Semester notes, syllabus, and learning resources in one workspace</li>
+                  <li>Personal study goals, reading preferences, and daily reminders</li>
+                  <li>Email and Google sign-in with optional biometric app lock</li>
+                </ul>
+
+                <div class="project-tech-inline label-mono" aria-label="Technology stack">
+                  <span>Flutter</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Dart</span>
+                  <span aria-hidden="true">/</span>
+                  <span>GetX</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Firebase Auth</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Cloud Firestore</span>
+                  <span aria-hidden="true">/</span>
+                  <span>Firebase Storage</span>
+                </div>
+
+                <div class="project-actions">
+                  <button
+                    type="button"
+                    class="btn btn-dark"
+                    data-open-case-study="notesphere"
+                    data-magnetic
+                    data-cursor-hover
+                  >
+                    <span>Explore Case Study</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="mockup-stage mockup-stage-mobile project-media-order" data-parallax-media>
+                <div class="device-frame-bar" aria-hidden="true">
+                  <span class="label-mono">Flutter · Android Showcase</span>
+                  <span class="device-pill-notch"></span>
+                </div>
+                <button
+                  type="button"
+                  class="project-media-wrap project-media-mobile"
+                  data-open-case-study="notesphere"
+                  data-cursor-hover
+                  aria-label="Open NoteSphere Case Study"
+                >
+                  <img
+                    src="/assets/aistudio/NoteSphere_Study_App_Showcase__1__f86869a7.png"
+                    alt="NoteSphere Flutter mobile application showcase cover"
+                    class="project-image"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="project-media-fallback" hidden>
+                    <span class="label-mono">02 · Mobile Application</span>
+                    <strong class="fallback-title">NOTESPHERE</strong>
+                  </div>
+                  <span class="media-overlay-label label-mono">Open Case Study</span>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- GitHub Profile Link Strip -->
+          <div class="projects-github-bar scroll-reveal">
+            <p class="body-md text-muted-light">
+              Explore additional experiments, repositories, and source code on GitHub.
+            </p>
+            <a
+              href="https://github.com/akshitthadoda"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-dark"
+              data-magnetic
+              data-cursor-hover
+            >
+              <span>View GitHub Profile</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           8. APPROACH / WORKFLOW SECTION (Light Gray Surface)
+           ================================================================ -->
+      <section id="approach" class="section theme-light-muted section-bordered-light">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <h2 class="section-title">
+              MY <span class="text-outline-black" data-cursor-hover>APPROACH.</span>
+            </h2>
+            <span class="label-mono section-kicker">Development Process</span>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card scroll-reveal stagger-1" data-cursor-hover>
+              <span class="label-mono process-num tabular-nums">01 — Discover</span>
+              <h3 class="process-title">Discover</h3>
+              <p class="body-sm text-muted-light">
+                Understand the problem, user needs, and core functional requirements before writing a single line of code.
+              </p>
+            </article>
+
+            <article class="process-card scroll-reveal stagger-2" data-cursor-hover>
+              <span class="label-mono process-num tabular-nums">02 — Plan</span>
+              <h3 class="process-title">Plan</h3>
+              <p class="body-sm text-muted-light">
+                Prepare the information structure, data schema, responsive layout grid, and technical approach cleanly.
+              </p>
+            </article>
+
+            <article class="process-card scroll-reveal stagger-3" data-cursor-hover>
+              <span class="label-mono process-num tabular-nums">03 — Develop</span>
+              <h3 class="process-title">Develop</h3>
+              <p class="body-sm text-muted-light">
+                Build responsive, accessible, and functional solutions with clean code, smooth interactions, and reliable data flow.
+              </p>
+            </article>
+
+            <article class="process-card scroll-reveal stagger-4" data-cursor-hover>
+              <span class="label-mono process-num tabular-nums">04 — Refine</span>
+              <h3 class="process-title">Refine</h3>
+              <p class="body-sm text-muted-light">
+                Test across devices, optimize performance and animation timing, and polish details for the final release.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           9. CONTACT SECTION (Pure Black with Validated Contact Form)
+           ================================================================ -->
+      <section id="contact" class="section theme-dark section-contact">
+        <div class="container">
+          <div class="contact-hero scroll-reveal">
+            <span class="label-mono contact-kicker">Get In Touch</span>
+            <h2 class="contact-display">
+              LET'S CREATE SOMETHING <span class="text-outline-white" data-cursor-hover>AMAZING.</span>
+            </h2>
+          </div>
+
+          <div class="contact-split scroll-reveal">
+            <!-- Left Column: Direct Details & Social Links -->
+            <div class="contact-primary-col">
+              <p class="body-md contact-lead">
+                Have a project in mind, looking for a web or Flutter developer, or interested in collaborating on AI and creative tech? Send a message directly or connect below.
+              </p>
+
+              <div class="contact-direct-lines">
+                <div class="contact-direct-row">
+                  <span class="label-mono meta-label-dark">Email</span>
+                  <div class="contact-email-wrap">
+                    <a href="mailto:akshitthadoda88@gmail.com" class="contact-text-link underline-animate" data-cursor-hover>
+                      akshitthadoda88@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      id="copy-email-btn"
+                      class="copy-btn label-mono"
+                      aria-label="Copy email address"
+                      data-cursor-hover
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-direct-row">
+                  <span class="label-mono meta-label-dark">Phone</span>
+                  <a href="tel:+919904749475" class="contact-text-link underline-animate tabular-nums" data-cursor-hover>
+                    +91 9904749475
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-social-wrap">
+                <span class="label-mono meta-label-dark">Connect</span>
+                <div class="social-grid">
+                  <a
+                    href="https://www.linkedin.com/in/akshit-thadoda-406084376/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card"
+                    data-cursor-hover
+                  >
+                    <span class="label-mono">LinkedIn</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+
+                  <a
+                    href="https://github.com/akshitthadoda"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card"
+                    data-cursor-hover
+                  >
+                    <span class="label-mono">GitHub</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+
+                  <a
+                    href="https://wa.me/919904749475"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card"
+                    data-cursor-hover
+                  >
+                    <span class="label-mono">WhatsApp</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                  </a>
+
+                  <a
+                    href="mailto:akshitthadoda88@gmail.com"
+                    class="social-card"
+                    data-cursor-hover
+                  >
+                    <span class="label-mono">E-Mail</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Inline Validated Contact Form (with mailto fallback) -->
+            <div class="contact-form-panel">
+              <form id="inline-contact-form" class="modal-form" novalidate>
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="inline-name" class="label-mono form-label">Your Name</label>
+                    <input
+                      id="inline-name"
+                      name="name"
+                      type="text"
+                      required
+                      autocomplete="name"
+                      placeholder="Your name"
+                      class="form-input"
+                    />
+                    <span class="field-error" id="inline-name-error" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="inline-email" class="label-mono form-label">Your Email</label>
+                    <input
+                      id="inline-email"
+                      name="email"
+                      type="email"
+                      required
+                      autocomplete="email"
+                      placeholder="you@domain.com"
+                      class="form-input"
+                    />
+                    <span class="field-error" id="inline-email-error" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="inline-subject" class="label-mono form-label">Subject</label>
+                  <input
+                    id="inline-subject"
+                    name="subject"
+                    type="text"
+                    placeholder="Project inquiry, opportunity, or collaboration"
+                    class="form-input"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="inline-message" class="label-mono form-label">Message</label>
+                  <textarea
+                    id="inline-message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Share a few details about your project or idea..."
+                    class="form-input"
+                  ></textarea>
+                  <span class="field-error" id="inline-message-error" role="alert"></span>
+                </div>
+
+                <div id="inline-form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+                <div class="modal-footer-row">
+                  <span class="label-mono form-recipient">Opens your email client · Direct mailto</span>
+                  <button type="submit" class="btn btn-light" data-magnetic data-cursor-hover>
+                    <span>Send Message</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                      <line x1="22" y1="2" x2="11" y2="13"></line>
+                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         10. FOOTER (Pure Black)
+         ================================================================ -->
+    <footer class="site-footer theme-dark scroll-reveal">
+      <div class="container footer-inner">
+        <span class="label-mono footer-copy">
+          © 2026 AKSHIT THADODA. ALL RIGHTS RESERVED.
+        </span>
+        <a href="#home" class="footer-top-link label-mono" data-cursor-hover>
+          <span>Back to Top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+    <!-- ================================================================
+         QUICK CONTACT MODAL ("Let's Talk" Header Trigger)
+         ================================================================ -->
+    <div
+      id="contact-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="contact-modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <span class="label-mono meta-label-dark">Direct Mail</span>
+            <h3 id="contact-modal-title" class="modal-title">Let's Talk.</h3>
+          </div>
+          <button
+            id="contact-modal-close"
+            type="button"
+            class="icon-btn"
+            aria-label="Close contact form"
+            data-cursor-hover
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <form id="contact-mail-form" class="modal-form" novalidate>
+          <div class="form-field">
+            <label for="contact-name" class="label-mono form-label">Your Name</label>
+            <input
+              id="contact-name"
+              name="name"
+              type="text"
+              required
+              placeholder="Your name"
+              class="form-input"
+            />
+            <span class="field-error" id="contact-name-error" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email" class="label-mono form-label">Your Email</label>
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              required
+              placeholder="you@domain.com"
+              class="form-input"
+            />
+            <span class="field-error" id="contact-email-error" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-subject" class="label-mono form-label">Subject</label>
+            <input
+              id="contact-subject"
+              name="subject"
+              type="text"
+              placeholder="Project inquiry, collaboration, or service"
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message" class="label-mono form-label">Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="4"
+              required
+              placeholder="Tell me about your project or idea..."
+              class="form-input"
+            ></textarea>
+            <span class="field-error" id="contact-message-error" role="alert"></span>
+          </div>
+
+          <div id="contact-form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+          <div class="modal-footer-row">
+            <span class="label-mono form-recipient">To: akshitthadoda88@gmail.com</span>
+            <button type="submit" class="btn btn-light" data-cursor-hover>
+              <span>Send via Mail</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         INTERACTIVE CASE STUDY OVERLAY (PRT Global Supply & NoteSphere)
+         ================================================================ -->
+    <div
+      id="case-study-overlay"
+      class="case-study-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project Case Study"
+      hidden
+    ></div>
+  </body>
+</html>
